@@ -20,6 +20,13 @@ test.beforeEach(async ({ page, context, request }) => {
   page.on('pageerror', (err) => console.error('PAGE EXCEPTION:', err.message));
   await page.goto('/');
   await page.waitForSelector('#nodes-layer g.node', { timeout: 5000 });
+  // Wait for the /ws/events socket before any test clicks Play. The canvas
+  // renders before the socket opens, and the initial Hello + LSA fire at t≈0
+  // of Start: a socket that connects later misses them, so the next chatter
+  // is the first jittered Hello ~10s out. The SPA creates #conn-banner on the
+  // first socket open (or close) and hides it while connected.
+  await expect(page.locator('#conn-banner')).toBeAttached({ timeout: 5000 });
+  await expect(page.locator('#conn-banner')).toBeHidden();
 });
 
 test('repositions a node while the sim is running', async ({ page }) => {
