@@ -13,6 +13,14 @@ Nothing yet.
 
 ---
 
+## [1.0.5] - 2026-12-12
+
+Security patch for the container image: rebuilt to pick up Debian's OpenSSL
+3.5.10 update, which fixes CVE-2026-107494 and CVE-2026-124709. FastAPI's
+minimum version is raised to 0.165.0.
+
+---
+
 ## [1.0.4] - 2026-11-30
 
 Security patch for the container image: rebuilt to pick up Debian's fix for
@@ -53,7 +61,8 @@ an SVG canvas. Ships as a source checkout and as a container image
 (`ghcr.io/lukius/loom`). See the [README](README.md) and [`docs/`](docs/)
 for details.
 
-[Unreleased]: https://github.com/lukius/loom/compare/v1.0.4...HEAD
+[Unreleased]: https://github.com/lukius/loom/compare/v1.0.5...HEAD
+[1.0.5]: https://github.com/lukius/loom/releases/tag/v1.0.5
 [1.0.4]: https://github.com/lukius/loom/releases/tag/v1.0.4
 [1.0.3]: https://github.com/lukius/loom/releases/tag/v1.0.3
 [1.0.2]: https://github.com/lukius/loom/releases/tag/v1.0.2
