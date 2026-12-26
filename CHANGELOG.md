@@ -13,6 +13,13 @@ Nothing yet.
 
 ---
 
+## [1.0.6] - 2026-12-26
+
+Security patch for the container image: rebuilt to pick up Debian's shadow
+4.17.5 update (`passwd`, `login.defs`), which fixes CVE-2026-150246.
+
+---
+
 ## [1.0.5] - 2026-12-12
 
 Security patch for the container image: rebuilt to pick up Debian's OpenSSL
@@ -61,7 +68,8 @@ an SVG canvas. Ships as a source checkout and as a container image
 (`ghcr.io/lukius/loom`). See the [README](README.md) and [`docs/`](docs/)
 for details.
 
-[Unreleased]: https://github.com/lukius/loom/compare/v1.0.5...HEAD
+[Unreleased]: https://github.com/lukius/loom/compare/v1.0.6...HEAD
+[1.0.6]: https://github.com/lukius/loom/releases/tag/v1.0.6
 [1.0.5]: https://github.com/lukius/loom/releases/tag/v1.0.5
 [1.0.4]: https://github.com/lukius/loom/releases/tag/v1.0.4
 [1.0.3]: https://github.com/lukius/loom/releases/tag/v1.0.3
