@@ -9,7 +9,7 @@ import { state, persist, CONFIG_DEFAULTS, PROTOCOL_DEFAULTS } from './state.js';
 import { toast } from './utils.js';
 
 // In the browser, js-yaml is loaded via CDN as a global (see web/index.html
-// <script src="…/js-yaml.min.js">). In the vitest environment the test setup
+// <script src="…/js-yaml.umd.min.js">). In the vitest environment the test setup
 // file installs the npm package onto globalThis.jsyaml before any module that
 // uses it is imported. We deliberately avoid `import 'js-yaml'` so this module
 // stays loadable in the browser via native ESM (bare specifiers cannot be
@@ -135,7 +135,7 @@ export function exportYaml() {
       },
     },
   };
-  return jsyaml().dump(out, { quotingType: '"', forceQuotes: true, lineWidth: -1, indent: 2 });
+  return jsyaml().dump(out, { quoteStyle: 'double', forceQuotes: true, lineWidth: -1, indent: 2 });
 }
 
 /* ---------- importYaml ---------------------------------------------------

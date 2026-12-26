@@ -9,7 +9,9 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
-Nothing yet.
+### Changed
+
+- The browser now loads js-yaml 5.5.1. Imported and exported YAML is unchanged.
 
 ---
 
