@@ -9,9 +9,9 @@
     "screenshot": "node tools/screenshot.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.65",
+    "@playwright/test": "1.66",
     "happy-dom": "^21.0.4",
     "js-yaml": "^4.3.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
